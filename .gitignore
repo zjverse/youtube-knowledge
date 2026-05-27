@@ -1,0 +1,26 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+cookies/*.txt
+cookies/*.cookies
+cookies/*.json
+
+input_urls.txt
+
+output/videos/*
+!output/videos/.gitkeep
+output/raw/transcripts/*
+!output/raw/transcripts/.gitkeep
+output/raw/descriptions/*
+!output/raw/descriptions/.gitkeep
+output/raw/audio/
+
+data/videos.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo

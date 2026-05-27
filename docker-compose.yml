@@ -1,0 +1,15 @@
+services:
+  youtube-knowledge:
+    build: .
+    image: youtube-knowledge-mvp:latest
+    working_dir: /app
+    ports:
+      - "4010:4010"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - .:/app
+    command: ["python", "main.py"]
+    stdin_open: true
+    tty: true

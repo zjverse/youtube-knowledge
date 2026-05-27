@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.git/
+cookies/*.txt
+cookies/*.cookies
+cookies/*.json
+data/videos.db
+output/
